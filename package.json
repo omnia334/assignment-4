@@ -1,0 +1,15 @@
+{
+  "name": "omnia-mohamed-c45-saturday10-4-offline-assignment4",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start:dev": "node --watch main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
